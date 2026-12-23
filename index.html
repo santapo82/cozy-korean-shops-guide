@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FDF8F0">
+<title>Cozy Korean Shops — Bonus Color Guide | Studio Hanok</title>
+<meta name="description" content="Finished color examples, poetic story notes, and marker palette ideas for all 30 pages of the Cozy Korean Shops Coloring Book by Studio Hanok.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23FDF8F0'/><rect x='14' y='30' width='36' height='22' rx='2' fill='%23F6E7CC' stroke='%234A3423' stroke-width='3'/><path d='M9 30 L13 15 H51 L55 30 Z' fill='%233D7A6E' stroke='%234A3423' stroke-width='3' stroke-linejoin='round'/><rect x='19' y='36' width='12' height='10' fill='%23A8D8C9' stroke='%234A3423' stroke-width='2.5'/><rect x='37' y='36' width='9' height='16' fill='%23D95D39' stroke='%234A3423' stroke-width='2.5'/></svg>">
+<style>
+:root {
+  --cream: #FDF8F0;
+  --card: #FFFDF8;
+  --espresso: #4A3423;
+  --brown: #7A5A40;
+  --text: #5E4A3A;
+  --muted: #907A68;
+  --line: #EADBC6;
+  --coral: #D95D39;
+  --coral-soft: #F8E1D6;
+  --teal: #3D7A6E;
+  --teal-soft: #DDEBE6;
+  --gold: #E3A84C;
+  --sage: #7FA88A;
+  --shadow: 0 8px 24px rgba(74, 52, 35, .09);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Apple SD Gothic Neo", "Malgun Gothic", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+html.no-scroll, html.no-scroll body { overflow: hidden; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 520px at 50% -140px, #FFF4E2 0%, rgba(255, 244, 226, 0) 70%),
+    var(--cream);
+  color: var(--espresso);
+  font-family: var(--sans);
+  line-height: 1.5;
+}
+img { max-width: 100%; }
+button { font: inherit; color: inherit; }
+
+/* ---------- hero ---------- */
+.hero { padding: 44px 20px 22px; text-align: center; }
+.hero-inner { max-width: 760px; margin: 0 auto; }
+.eyebrow {
+  margin: 0 0 12px; color: var(--teal); font-size: .72rem; font-weight: 800;
+  letter-spacing: .2em; text-transform: uppercase;
+}
+.hero h1 {
+  margin: 0; font-family: var(--serif); font-weight: 700;
+  font-size: clamp(2.15rem, 8vw, 3.6rem); line-height: 1.05; letter-spacing: -.01em;
+}
+.hero h1 span { display: block; font-style: italic; font-weight: 400; color: var(--teal); font-size: .52em; margin-top: .22em; letter-spacing: .01em; }
+.hero .sub { margin: 16px auto 0; max-width: 560px; font-size: 1.02rem; color: var(--text); }
+.hero .hint { margin: 8px auto 0; max-width: 560px; font-size: .88rem; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+.chips span {
+  display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+  font-size: .76rem; font-weight: 600; color: var(--brown);
+}
+.chips span::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--teal); }
+
+/* ---------- filters ---------- */
+.filters {
+  position: sticky; top: 0; z-index: 20; margin-top: 6px;
+  background: rgba(253, 248, 240, .93);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.filters-inner {
+  display: flex; gap: 8px; max-width: 1180px; margin: 0 auto;
+  padding: 12px 16px; overflow-x: auto; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.filters-inner::-webkit-scrollbar { display: none; }
+.pill {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px;
+  padding: 8px 14px; border-radius: 999px; border: 1.5px solid var(--line);
+  background: var(--card); font-size: .84rem; font-weight: 700; color: var(--espresso);
+  cursor: pointer; white-space: nowrap; transition: background .16s, border-color .16s, color .16s, transform .16s;
+}
+.pill:hover { border-color: var(--teal); }
+.pill:active { transform: scale(.97); }
+.pill.active { background: var(--teal); border-color: var(--teal); color: #FFF9F0; }
+.pill .cnt {
+  font-size: .7rem; font-weight: 700; padding: 1px 7px; border-radius: 999px;
+  background: rgba(74, 52, 35, .08); color: inherit;
+}
+.pill.active .cnt { background: rgba(255, 255, 255, .24); }
+.pdot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.pill.active .pdot { background: #FFF3E0 !important; }
+
+/* ---------- grid + cards ---------- */
+main { padding: 22px 16px 12px; }
+.grid {
+  display: grid; gap: 22px; max-width: 1180px; margin: 0 auto;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 24px;
+  overflow: hidden; box-shadow: var(--shadow); cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease;
+  scroll-margin-top: 76px;
+  -webkit-tap-highlight-color: transparent;
+}
+.card[hidden] { display: none; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(74, 52, 35, .14); }
+.card:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.thumb { position: relative; aspect-ratio: 1 / 1; background: #FBF2E4; overflow: hidden; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+.card:hover .thumb img { transform: scale(1.025); }
+.badge {
+  position: absolute; top: 12px; left: 12px; padding: 5px 11px; border-radius: 999px;
+  background: rgba(74, 52, 35, .86); color: #FFF7EA; font-size: .74rem; font-weight: 800;
+  letter-spacing: .06em; text-transform: uppercase;
+}
+.zoom {
+  position: absolute; right: 12px; bottom: 12px; padding: 5px 10px; border-radius: 999px;
+  background: rgba(253, 248, 240, .92); color: var(--espresso); font-size: .7rem; font-weight: 700;
+  box-shadow: 0 2px 8px rgba(74, 52, 35, .16);
+}
+.zoom::before { content: "\2922  "; }
+.body { padding: 16px 18px 18px; }
+.part { margin: 0; font-size: .66rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+.p-everyday { color: #3D7A6E; }
+.p-classics { color: #C65533; }
+.p-hangout { color: #A67C22; }
+.p-evening { color: #4C6078; }
+.title { margin: 4px 0 1px; font-family: var(--serif); font-size: 1.32rem; line-height: 1.22; }
+.ko { margin: 0 0 9px; font-size: .96rem; font-weight: 600; color: var(--brown); }
+.story {
+  margin: 0 0 14px; padding: 9px 12px 10px 14px; border-left: 3px solid var(--teal-soft);
+  background: #FAF4E8; border-radius: 0 12px 12px 0;
+  font-family: var(--serif); font-style: italic; font-size: .95rem; line-height: 1.52; color: var(--text);
+}
+.palette { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 0; padding: 0; }
+.palette li { display: flex; align-items: center; gap: 7px; }
+.dot {
+  width: 20px; height: 20px; border-radius: 50%; flex: 0 0 auto;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .55), 0 0 0 1px rgba(74, 52, 35, .14);
+}
+.sw { display: flex; flex-direction: column; line-height: 1.16; }
+.sw b { font-size: .7rem; font-weight: 700; color: var(--espresso); }
+.sw i { font-style: normal; font-size: .64rem; color: var(--muted); font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+
+.empty { text-align: center; padding: 60px 20px; color: var(--muted); }
+
+/* ---------- footer ---------- */
+footer { margin-top: 26px; padding: 30px 20px 46px; text-align: center; border-top: 1px solid var(--line); color: var(--brown); }
+footer .f-title { margin: 0; font-family: var(--serif); font-weight: 700; font-size: 1.12rem; color: var(--espresso); }
+footer p { margin: 6px auto 0; max-width: 560px; font-size: .84rem; }
+footer .small { color: var(--muted); font-size: .78rem; }
+
+/* ---------- lightbox ---------- */
+.lightbox {
+  position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column;
+  background: rgba(37, 25, 17, .96); color: #FCF4E7; overflow-y: auto; overscroll-behavior: contain;
+  opacity: 0; transition: opacity .18s ease;
+}
+.lightbox.open { opacity: 1; }
+.lb-figure { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; padding: 60px 14px 8px; margin: 0; }
+.lb-figure img {
+  display: block; max-width: min(94vw, 560px); max-height: 56vh; width: auto; height: auto;
+  border-radius: 18px; box-shadow: 0 24px 60px rgba(0, 0, 0, .45); background: #FBF2E4;
+}
+.lb-info { width: 100%; max-width: 600px; margin: 0 auto; padding: 14px 22px 46px; }
+.lb-count { margin: 0 0 6px; font-size: .74rem; font-weight: 800; letter-spacing: .18em; color: #9FD0BE; text-transform: uppercase; }
+.lb-info h2 { margin: 0; font-family: var(--serif); font-size: 1.72rem; line-height: 1.15; color: #FFF9EE; }
+.lb-ko { margin: 4px 0 0; font-size: 1.02rem; font-weight: 600; color: #E4CFB6; }
+.lb-part { margin: 8px 0 0; font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #9FC4B6; }
+.lb-desc { margin: 12px 0 0; font-family: var(--serif); font-style: italic; font-size: 1.02rem; line-height: 1.62; color: #F4EADB; }
+.lb-palette { list-style: none; display: flex; flex-wrap: wrap; gap: 11px 18px; margin: 16px 0 0; padding: 16px 0 0; border-top: 1px solid rgba(252, 244, 231, .16); }
+.lb-palette li { display: flex; align-items: center; gap: 8px; }
+.lb-palette .dot { width: 24px; height: 24px; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .5), 0 0 0 1px rgba(0, 0, 0, .25); }
+.lb-palette .sw b { color: #FBF2E4; font-size: .78rem; }
+.lb-palette .sw i { color: #C9B29B; font-size: .68rem; }
+.lb-tip { margin: 20px 0 0; font-size: .74rem; color: #B79E86; text-align: center; }
+
+.lb-btn {
+  position: fixed; z-index: 102; display: inline-flex; align-items: center; justify-content: center;
+  width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(252, 244, 231, .3);
+  background: rgba(252, 244, 231, .13); color: #FCF4E7; cursor: pointer;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  transition: background .15s, transform .15s; padding: 0; line-height: 1;
+}
+.lb-btn:hover { background: rgba(252, 244, 231, .26); }
+.lb-btn:active { transform: scale(.94); }
+.lb-btn:focus-visible { outline: 2px solid #F0A58B; outline-offset: 2px; }
+.lb-close { top: max(12px, env(safe-area-inset-top)); right: 12px; font-size: 1.7rem; }
+.lb-close span { display: block; margin-top: -3px; }
+.lb-prev { top: 30vh; left: 8px; font-size: 1.9rem; }
+.lb-next { top: 30vh; right: 8px; font-size: 1.9rem; }
+.lb-prev span, .lb-next span { display: block; margin-top: -4px; }
+
+@media (min-width: 920px) {
+  .hero { padding-top: 60px; }
+  main { padding: 28px 24px 16px; }
+  .lightbox { flex-direction: row; align-items: center; justify-content: center; gap: 30px; padding: 40px 70px; opacity: 0; }
+  .lb-figure { flex: 1 1 auto; padding: 0; min-width: 0; }
+  .lb-figure img { max-width: 100%; max-height: 86vh; max-width: min(100%, 86vh); }
+  .lb-info { flex: 0 0 400px; max-width: 420px; padding: 0; margin: 0; max-height: 86vh; overflow-y: auto; }
+  .lb-prev, .lb-next { top: 50%; transform: translateY(-50%); }
+  .lb-prev { left: 16px; }
+  .lb-next { right: 16px; }
+  .lb-prev:active, .lb-next:active { transform: translateY(-50%) scale(.94); }
+  .lb-tip { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Studio Hanok · Bonus Color Guide</p>
+    <h1>Cozy Korean Shops <span>Color Guide</span></h1>
+    <p class="sub">Finished color examples for all 30 pages of your coloring book — with cozy story notes and marker palette ideas.</p>
+    <p class="hint">Every illustration in your book is numbered 01–30 and carries the same story note below — find the matching card and let the colors inspire you.</p>
+    <div class="chips" aria-hidden="true">
+      <span>30 full-color storefronts</span><span>Poetic story notes</span><span>Palette ideas</span><span>Tap to zoom</span>
+    </div>
+  </div>
+</header>
+
+<nav class="filters" aria-label="Filter by chapter">
+  <div class="filters-inner" id="filters">
+    <button class="pill active" type="button" data-part="all" aria-pressed="true">All <span class="cnt">30</span></button>
+      <button class="pill" type="button" data-part="everyday" aria-pressed="false"><span class="pdot" style="background:#3D7A6E"></span>Everyday Corners <span class="cnt">8</span></button>
+      <button class="pill" type="button" data-part="classics" aria-pressed="false"><span class="pdot" style="background:#D95D39"></span>Neighborhood Classics <span class="cnt">8</span></button>
+      <button class="pill" type="button" data-part="hangout" aria-pressed="false"><span class="pdot" style="background:#C28A2C"></span>Hangout Spots <span class="cnt">8</span></button>
+      <button class="pill" type="button" data-part="evening" aria-pressed="false"><span class="pdot" style="background:#51657C"></span>Evening Alleys <span class="cnt">6</span></button>
+  </div>
+</nav>
+
+<main>
+  <section class="grid" id="grid" aria-label="Color reference gallery">
+    <article class="card" data-no="01" data-part="everyday" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 01 — Neighborhood Pharmacy · 약국. Open color reference.">
+  <div class="thumb">
+    <img src="images/01.jpg" alt="Finished color example: Neighborhood Pharmacy (약국)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 01</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-everyday">Everyday Corners</p>
+    <h2 class="title">Neighborhood Pharmacy</h2>
+    <p class="ko" lang="ko">약국</p>
+    <p class="story">A mint-green awning hums over shelves of amber bottles while a small dog keeps watch beside a red bicycle.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#A8D8C9"></span><span class="sw"><b>Mint Awning</b><i>#A8D8C9</i></span></li>
+          <li><span class="dot" style="background:#7FA88A"></span><span class="sw"><b>Sage Leaf</b><i>#7FA88A</i></span></li>
+          <li><span class="dot" style="background:#F6E7CC"></span><span class="sw"><b>Warm Cream</b><i>#F6E7CC</i></span></li>
+          <li><span class="dot" style="background:#D9A45C"></span><span class="sw"><b>Amber Bottle</b><i>#D9A45C</i></span></li>
+          <li><span class="dot" style="background:#C9956B"></span><span class="sw"><b>Brick Tan</b><i>#C9956B</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="02" data-part="everyday" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 02 — Big Cup Coffee · 빅컵 커피. Open color reference.">
+  <div class="thumb">
+    <img src="images/02.jpg" alt="Finished color example: Big Cup Coffee (빅컵 커피)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 02</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-everyday">Everyday Corners</p>
+    <h2 class="title">Big Cup Coffee</h2>
+    <p class="ko" lang="ko">빅컵 커피</p>
+    <p class="story">Yellow stripes, a string of bulbs, and one very large cup invite you to slow down and sip something warm.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F2C14E"></span><span class="sw"><b>Butter Yellow</b><i>#F2C14E</i></span></li>
+          <li><span class="dot" style="background:#3F3A36"></span><span class="sw"><b>Charcoal Stripe</b><i>#3F3A36</i></span></li>
+          <li><span class="dot" style="background:#7B5335"></span><span class="sw"><b>Espresso Brown</b><i>#7B5335</i></span></li>
+          <li><span class="dot" style="background:#F8E7C8"></span><span class="sw"><b>Latte Cream</b><i>#F8E7C8</i></span></li>
+          <li><span class="dot" style="background:#CFE8F0"></span><span class="sw"><b>Sky Blue</b><i>#CFE8F0</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="03" data-part="everyday" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 03 — 24H Convenience Store · 24시 편의점. Open color reference.">
+  <div class="thumb">
+    <img src="images/03.jpg" alt="Finished color example: 24H Convenience Store (24시 편의점)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 03</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-everyday">Everyday Corners</p>
+    <h2 class="title">24H Convenience Store</h2>
+    <p class="ko" lang="ko">24시 편의점</p>
+    <p class="story">Under a striped awning the corner mart glows all night, with steaming ramen and a raccoon keeping cozy company.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#8FCFC0"></span><span class="sw"><b>Mint Stripe</b><i>#8FCFC0</i></span></li>
+          <li><span class="dot" style="background:#F4E6C8"></span><span class="sw"><b>Cream Wall</b><i>#F4E6C8</i></span></li>
+          <li><span class="dot" style="background:#F2D48C"></span><span class="sw"><b>Window Glow</b><i>#F2D48C</i></span></li>
+          <li><span class="dot" style="background:#BFE0E8"></span><span class="sw"><b>Freezer Blue</b><i>#BFE0E8</i></span></li>
+          <li><span class="dot" style="background:#D9B77A"></span><span class="sw"><b>Rooftop Tan</b><i>#D9B77A</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="04" data-part="everyday" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 04 — Cozy Ramen Shop · 라면. Open color reference.">
+  <div class="thumb">
+    <img src="images/04.jpg" alt="Finished color example: Cozy Ramen Shop (라면)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 04</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-everyday">Everyday Corners</p>
+    <h2 class="title">Cozy Ramen Shop</h2>
+    <p class="ko" lang="ko">라면</p>
+    <p class="story">A red lantern sways by the tiled roof as steam curls from the doorway and a fox twirls noodles in the evening air.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D9482F"></span><span class="sw"><b>Lantern Red</b><i>#D9482F</i></span></li>
+          <li><span class="dot" style="background:#8C99A6"></span><span class="sw"><b>Tile Grey</b><i>#8C99A6</i></span></li>
+          <li><span class="dot" style="background:#A9784E"></span><span class="sw"><b>Toasted Wood</b><i>#A9784E</i></span></li>
+          <li><span class="dot" style="background:#F8E8C8"></span><span class="sw"><b>Broth Cream</b><i>#F8E8C8</i></span></li>
+          <li><span class="dot" style="background:#E39A4E"></span><span class="sw"><b>Fox Orange</b><i>#E39A4E</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="05" data-part="everyday" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 05 — Pastel Donut House · 도넛하우스. Open color reference.">
+  <div class="thumb">
+    <img src="images/05.jpg" alt="Finished color example: Pastel Donut House (도넛하우스)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 05</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-everyday">Everyday Corners</p>
+    <h2 class="title">Pastel Donut House</h2>
+    <p class="ko" lang="ko">도넛하우스</p>
+    <p class="story">Pink frosting and cream stripes make every donut in the window look like a tiny celebration, one bite at a time.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F4A7B5"></span><span class="sw"><b>Frosting Pink</b><i>#F4A7B5</i></span></li>
+          <li><span class="dot" style="background:#E87F92"></span><span class="sw"><b>Strawberry</b><i>#E87F92</i></span></li>
+          <li><span class="dot" style="background:#F9E3CE"></span><span class="sw"><b>Cream Stripe</b><i>#F9E3CE</i></span></li>
+          <li><span class="dot" style="background:#D99A52"></span><span class="sw"><b>Donut Gold</b><i>#D99A52</i></span></li>
+          <li><span class="dot" style="background:#7A4E35"></span><span class="sw"><b>Icing Chocolate</b><i>#7A4E35</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="06" data-part="everyday" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 06 — Corner Roast Cafe · 로스트 &amp; 컴퍼니. Open color reference.">
+  <div class="thumb">
+    <img src="images/06.jpg" alt="Finished color example: Corner Roast Cafe (로스트 &amp; 컴퍼니)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 06</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-everyday">Everyday Corners</p>
+    <h2 class="title">Corner Roast Cafe</h2>
+    <p class="ko" lang="ko">로스트 &amp; 컴퍼니</p>
+    <p class="story">Deep forest green and the scent of fresh beans wrap around a corner where a rabbit lingers over a morning coffee.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#3D6B4F"></span><span class="sw"><b>Forest Green</b><i>#3D6B4F</i></span></li>
+          <li><span class="dot" style="background:#2F5540"></span><span class="sw"><b>Deep Pine</b><i>#2F5540</i></span></li>
+          <li><span class="dot" style="background:#6B4A32"></span><span class="sw"><b>Coffee Bean</b><i>#6B4A32</i></span></li>
+          <li><span class="dot" style="background:#C9D3B0"></span><span class="sw"><b>Sage Cream</b><i>#C9D3B0</i></span></li>
+          <li><span class="dot" style="background:#F2D9A0"></span><span class="sw"><b>Window Glow</b><i>#F2D9A0</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="07" data-part="everyday" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 07 — Blue &amp; Cream Bakery · 불랑제리 베이커리. Open color reference.">
+  <div class="thumb">
+    <img src="images/07.jpg" alt="Finished color example: Blue &amp; Cream Bakery (불랑제리 베이커리)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 07</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-everyday">Everyday Corners</p>
+    <h2 class="title">Blue &amp; Cream Bakery</h2>
+    <p class="ko" lang="ko">불랑제리 베이커리</p>
+    <p class="story">Shuttered windows and a blue awning frame warm loaves of bread, while a puppy trots home with a fresh baguette.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#7FA3C4"></span><span class="sw"><b>French Blue</b><i>#7FA3C4</i></span></li>
+          <li><span class="dot" style="background:#F6E5C4"></span><span class="sw"><b>Butter Cream</b><i>#F6E5C4</i></span></li>
+          <li><span class="dot" style="background:#D49A55"></span><span class="sw"><b>Baguette Gold</b><i>#D49A55</i></span></li>
+          <li><span class="dot" style="background:#5E86AB"></span><span class="sw"><b>Shutter Blue</b><i>#5E86AB</i></span></li>
+          <li><span class="dot" style="background:#E4B4A8"></span><span class="sw"><b>Dusty Rose</b><i>#E4B4A8</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="08" data-part="everyday" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 08 — Pink Takeout Cafe · 핑크 브루. Open color reference.">
+  <div class="thumb">
+    <img src="images/08.jpg" alt="Finished color example: Pink Takeout Cafe (핑크 브루)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 08</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-everyday">Everyday Corners</p>
+    <h2 class="title">Pink Takeout Cafe</h2>
+    <p class="ko" lang="ko">핑크 브루</p>
+    <p class="story">A pastel pink window, a teal bicycle, and an iced drink in paw make this the sweetest little stop on the block.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F4B9BD"></span><span class="sw"><b>Pastel Pink</b><i>#F4B9BD</i></span></li>
+          <li><span class="dot" style="background:#5E9E9A"></span><span class="sw"><b>Teal Bicycle</b><i>#5E9E9A</i></span></li>
+          <li><span class="dot" style="background:#F7D3C4"></span><span class="sw"><b>Strawberry Milk</b><i>#F7D3C4</i></span></li>
+          <li><span class="dot" style="background:#8A5A3C"></span><span class="sw"><b>Espresso</b><i>#8A5A3C</i></span></li>
+          <li><span class="dot" style="background:#FBF0DE"></span><span class="sw"><b>Window Cream</b><i>#FBF0DE</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="09" data-part="classics" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 09 — Snack Bar · 분식. Open color reference.">
+  <div class="thumb">
+    <img src="images/09.jpg" alt="Finished color example: Snack Bar (분식)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 09</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-classics">Neighborhood Classics</p>
+    <h2 class="title">Snack Bar</h2>
+    <p class="ko" lang="ko">분식</p>
+    <p class="story">Red awning, sizzling trays, and a bowl of tteokbokki make this the corner where the neighborhood gathers for a spicy afternoon.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D04A2E"></span><span class="sw"><b>Gochujang Red</b><i>#D04A2E</i></span></li>
+          <li><span class="dot" style="background:#E3A24A"></span><span class="sw"><b>Golden Fry</b><i>#E3A24A</i></span></li>
+          <li><span class="dot" style="background:#F8E6C8"></span><span class="sw"><b>Cream Stripe</b><i>#F8E6C8</i></span></li>
+          <li><span class="dot" style="background:#D9A45C"></span><span class="sw"><b>Fish Cake Tan</b><i>#D9A45C</i></span></li>
+          <li><span class="dot" style="background:#A9784E"></span><span class="sw"><b>Counter Wood</b><i>#A9784E</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="10" data-part="classics" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 10 — Alley Flower Shop · 꽃집. Open color reference.">
+  <div class="thumb">
+    <img src="images/10.jpg" alt="Finished color example: Alley Flower Shop (꽃집)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 10</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-classics">Neighborhood Classics</p>
+    <h2 class="title">Alley Flower Shop</h2>
+    <p class="ko" lang="ko">꽃집</p>
+    <p class="story">Green stripes and hanging baskets spill onto the brick lane, where a hedgehog hugs a bouquet almost as big as itself.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#7FA05B"></span><span class="sw"><b>Leaf Green</b><i>#7FA05B</i></span></li>
+          <li><span class="dot" style="background:#E3B7A4"></span><span class="sw"><b>Blush Brick</b><i>#E3B7A4</i></span></li>
+          <li><span class="dot" style="background:#E88FA3"></span><span class="sw"><b>Bouquet Pink</b><i>#E88FA3</i></span></li>
+          <li><span class="dot" style="background:#E9B44C"></span><span class="sw"><b>Marigold</b><i>#E9B44C</i></span></li>
+          <li><span class="dot" style="background:#C77B52"></span><span class="sw"><b>Pot Terracotta</b><i>#C77B52</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="11" data-part="classics" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 11 — Retro Stationery Store · 문방구. Open color reference.">
+  <div class="thumb">
+    <img src="images/11.jpg" alt="Finished color example: Retro Stationery Store (문방구)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 11</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-classics">Neighborhood Classics</p>
+    <h2 class="title">Retro Stationery Store</h2>
+    <p class="ko" lang="ko">문방구</p>
+    <p class="story">Under a tiled roof, pencils, capsule toys, and sweet childhood memories sit side by side with a lollipop puppy.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F2C14E"></span><span class="sw"><b>Pencil Yellow</b><i>#F2C14E</i></span></li>
+          <li><span class="dot" style="background:#8DB9CF"></span><span class="sw"><b>Sky Stripe</b><i>#8DB9CF</i></span></li>
+          <li><span class="dot" style="background:#E07856"></span><span class="sw"><b>Notebook Coral</b><i>#E07856</i></span></li>
+          <li><span class="dot" style="background:#D4553A"></span><span class="sw"><b>Snack Red</b><i>#D4553A</i></span></li>
+          <li><span class="dot" style="background:#7C8A96"></span><span class="sw"><b>Roof Slate</b><i>#7C8A96</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="12" data-part="classics" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 12 — Cozy Laundromat · 세탁소. Open color reference.">
+  <div class="thumb">
+    <img src="images/12.jpg" alt="Finished color example: Cozy Laundromat (세탁소)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 12</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-classics">Neighborhood Classics</p>
+    <h2 class="title">Cozy Laundromat</h2>
+    <p class="ko" lang="ko">세탁소</p>
+    <p class="story">Round washers hum behind the glass while a cat naps in the warm laundry basket, counting every spin cycle.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#9CC3D9"></span><span class="sw"><b>Powder Blue</b><i>#9CC3D9</i></span></li>
+          <li><span class="dot" style="background:#F4F1E8"></span><span class="sw"><b>Washer White</b><i>#F4F1E8</i></span></li>
+          <li><span class="dot" style="background:#7FB5B0"></span><span class="sw"><b>Bubble Teal</b><i>#7FB5B0</i></span></li>
+          <li><span class="dot" style="background:#D2B48C"></span><span class="sw"><b>Basket Tan</b><i>#D2B48C</i></span></li>
+          <li><span class="dot" style="background:#5E86AB"></span><span class="sw"><b>Denim Blue</b><i>#5E86AB</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="13" data-part="classics" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 13 — Neighborhood Hair Salon · 미용실. Open color reference.">
+  <div class="thumb">
+    <img src="images/13.jpg" alt="Finished color example: Neighborhood Hair Salon (미용실)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 13</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-classics">Neighborhood Classics</p>
+    <h2 class="title">Neighborhood Hair Salon</h2>
+    <p class="ko" lang="ko">미용실</p>
+    <p class="story">A spinning barber pole and blush-pink stripes greet a fluffy poodle stepping out with the freshest trim on the street.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F2AFA6"></span><span class="sw"><b>Blush Pink</b><i>#F2AFA6</i></span></li>
+          <li><span class="dot" style="background:#D98A8A"></span><span class="sw"><b>Salon Rose</b><i>#D98A8A</i></span></li>
+          <li><span class="dot" style="background:#5B7FA6"></span><span class="sw"><b>Barber Blue</b><i>#5B7FA6</i></span></li>
+          <li><span class="dot" style="background:#C9483C"></span><span class="sw"><b>Barber Red</b><i>#C9483C</i></span></li>
+          <li><span class="dot" style="background:#F7E6D0"></span><span class="sw"><b>Mirror Cream</b><i>#F7E6D0</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="14" data-part="classics" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 14 — Traditional Rice Cake Shop · 떡집. Open color reference.">
+  <div class="thumb">
+    <img src="images/14.jpg" alt="Finished color example: Traditional Rice Cake Shop (떡집)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 14</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-classics">Neighborhood Classics</p>
+    <h2 class="title">Traditional Rice Cake Shop</h2>
+    <p class="ko" lang="ko">떡집</p>
+    <p class="story">Beneath the old tiled roof, a bamboo steamer breathes steam over pastel songpyeon while a tiger proudly holds up a sweet rice cake.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F7F1E3"></span><span class="sw"><b>Rice White</b><i>#F7F1E3</i></span></li>
+          <li><span class="dot" style="background:#F2B8C0"></span><span class="sw"><b>Songpyeon Pink</b><i>#F2B8C0</i></span></li>
+          <li><span class="dot" style="background:#BFD8A8"></span><span class="sw"><b>Songpyeon Green</b><i>#BFD8A8</i></span></li>
+          <li><span class="dot" style="background:#C9A66B"></span><span class="sw"><b>Bamboo Tan</b><i>#C9A66B</i></span></li>
+          <li><span class="dot" style="background:#7C8A96"></span><span class="sw"><b>Roof Slate</b><i>#7C8A96</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="15" data-part="classics" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 15 — Side-Dish Market Shop · 반찬가게. Open color reference.">
+  <div class="thumb">
+    <img src="images/15.jpg" alt="Finished color example: Side-Dish Market Shop (반찬가게)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 15</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-classics">Neighborhood Classics</p>
+    <h2 class="title">Side-Dish Market Shop</h2>
+    <p class="ko" lang="ko">반찬가게</p>
+    <p class="story">Yellow stripes and trays of colorful banchan turn an everyday lunch stop into a little feast cooked with care.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D24E35"></span><span class="sw"><b>Kimchi Red</b><i>#D24E35</i></span></li>
+          <li><span class="dot" style="background:#F2C14E"></span><span class="sw"><b>Corn Yellow</b><i>#F2C14E</i></span></li>
+          <li><span class="dot" style="background:#7FA05B"></span><span class="sw"><b>Spinach Green</b><i>#7FA05B</i></span></li>
+          <li><span class="dot" style="background:#F8EBD0"></span><span class="sw"><b>Tray Cream</b><i>#F8EBD0</i></span></li>
+          <li><span class="dot" style="background:#E3B65C"></span><span class="sw"><b>Radish Gold</b><i>#E3B65C</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="16" data-part="classics" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 16 — Cozy Indie Bookstore · 책방. Open color reference.">
+  <div class="thumb">
+    <img src="images/16.jpg" alt="Finished color example: Cozy Indie Bookstore (책방)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 16</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-classics">Neighborhood Classics</p>
+    <h2 class="title">Cozy Indie Bookstore</h2>
+    <p class="ko" lang="ko">책방</p>
+    <p class="story">Red stripes, wooden crates, and a cart of secondhand finds lead to a bench where a bespectacled cat turns a page.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#C9634A"></span><span class="sw"><b>Brick Red</b><i>#C9634A</i></span></li>
+          <li><span class="dot" style="background:#B98A5E"></span><span class="sw"><b>Bookshop Wood</b><i>#B98A5E</i></span></li>
+          <li><span class="dot" style="background:#7FA88A"></span><span class="sw"><b>Shelf Green</b><i>#7FA88A</i></span></li>
+          <li><span class="dot" style="background:#F7EBD6"></span><span class="sw"><b>Page Cream</b><i>#F7EBD6</i></span></li>
+          <li><span class="dot" style="background:#E4B4A8"></span><span class="sw"><b>Dusty Rose</b><i>#E4B4A8</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="17" data-part="hangout" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 17 — Photo Booth &amp; Claw Arcade · 포토부스 · 인형뽑기. Open color reference.">
+  <div class="thumb">
+    <img src="images/17.jpg" alt="Finished color example: Photo Booth &amp; Claw Arcade (포토부스 · 인형뽑기)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 17</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-hangout">Hangout Spots</p>
+    <h2 class="title">Photo Booth &amp; Claw Arcade</h2>
+    <p class="ko" lang="ko">포토부스 · 인형뽑기</p>
+    <p class="story">Four-cut photo strips and a row of claw machines turn a small pink corner into an afternoon of giggles and bunting.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F4B2BC"></span><span class="sw"><b>Photo Pink</b><i>#F4B2BC</i></span></li>
+          <li><span class="dot" style="background:#C3B0D9"></span><span class="sw"><b>Lavender Stripe</b><i>#C3B0D9</i></span></li>
+          <li><span class="dot" style="background:#9FD0BE"></span><span class="sw"><b>Mint Awning</b><i>#9FD0BE</i></span></li>
+          <li><span class="dot" style="background:#F8EBD6"></span><span class="sw"><b>Photo Strip Cream</b><i>#F8EBD6</i></span></li>
+          <li><span class="dot" style="background:#4E4640"></span><span class="sw"><b>Camera Charcoal</b><i>#4E4640</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="18" data-part="hangout" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 18 — Coin Karaoke &amp; PC Room · 코인노래방 · PC방. Open color reference.">
+  <div class="thumb">
+    <img src="images/18.jpg" alt="Finished color example: Coin Karaoke &amp; PC Room (코인노래방 · PC방)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 18</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-hangout">Hangout Spots</p>
+    <h2 class="title">Coin Karaoke &amp; PC Room</h2>
+    <p class="ko" lang="ko">코인노래방 · PC방</p>
+    <p class="story">Upstairs the monitors glow and downstairs a microphone waits, inviting just one more verse before the night is over.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#C8B4D9"></span><span class="sw"><b>Lavender Wall</b><i>#C8B4D9</i></span></li>
+          <li><span class="dot" style="background:#9B7FBF"></span><span class="sw"><b>Karaoke Purple</b><i>#9B7FBF</i></span></li>
+          <li><span class="dot" style="background:#E88FA3"></span><span class="sw"><b>Mic Pink</b><i>#E88FA3</i></span></li>
+          <li><span class="dot" style="background:#5E86AB"></span><span class="sw"><b>PC Blue</b><i>#5E86AB</i></span></li>
+          <li><span class="dot" style="background:#E3B65C"></span><span class="sw"><b>Coin Gold</b><i>#E3B65C</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="19" data-part="hangout" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 19 — Claw Arcade &amp; Comic Cafe · 인형뽑기 · 만화카페. Open color reference.">
+  <div class="thumb">
+    <img src="images/19.jpg" alt="Finished color example: Claw Arcade &amp; Comic Cafe (인형뽑기 · 만화카페)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 19</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-hangout">Hangout Spots</p>
+    <h2 class="title">Claw Arcade &amp; Comic Cafe</h2>
+    <p class="ko" lang="ko">인형뽑기 · 만화카페</p>
+    <p class="story">Down below the claw machines beckon with plush prizes, and up the stairs a cat reads comics with a cup of cocoa.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#A8D8C9"></span><span class="sw"><b>Mint Facade</b><i>#A8D8C9</i></span></li>
+          <li><span class="dot" style="background:#F2A7B5"></span><span class="sw"><b>Claw Pink</b><i>#F2A7B5</i></span></li>
+          <li><span class="dot" style="background:#F8EBD6"></span><span class="sw"><b>Plush Cream</b><i>#F8EBD6</i></span></li>
+          <li><span class="dot" style="background:#E99A9A"></span><span class="sw"><b>Awning Rose</b><i>#E99A9A</i></span></li>
+          <li><span class="dot" style="background:#8DB9CF"></span><span class="sw"><b>Gacha Blue</b><i>#8DB9CF</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="20" data-part="hangout" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 20 — Comic Cafe &amp; Photo Studio · 만화카페 · 사진관. Open color reference.">
+  <div class="thumb">
+    <img src="images/20.jpg" alt="Finished color example: Comic Cafe &amp; Photo Studio (만화카페 · 사진관)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 20</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-hangout">Hangout Spots</p>
+    <h2 class="title">Comic Cafe &amp; Photo Studio</h2>
+    <p class="ko" lang="ko">만화카페 · 사진관</p>
+    <p class="story">An orange cat lounges with a comic while next door a tiny camera shop keeps everyone&#x27;s favorite memories framed.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#E39A4E"></span><span class="sw"><b>Orange Awning</b><i>#E39A4E</i></span></li>
+          <li><span class="dot" style="background:#F8E7C8"></span><span class="sw"><b>Comic Cream</b><i>#F8E7C8</i></span></li>
+          <li><span class="dot" style="background:#E4A7A7"></span><span class="sw"><b>Sofa Pink</b><i>#E4A7A7</i></span></li>
+          <li><span class="dot" style="background:#7FA05B"></span><span class="sw"><b>Book Spine Green</b><i>#7FA05B</i></span></li>
+          <li><span class="dot" style="background:#A9784E"></span><span class="sw"><b>Photo Frame Brown</b><i>#A9784E</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="21" data-part="hangout" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 21 — PC Room &amp; Billiard Hall · PC방 · 당구장. Open color reference.">
+  <div class="thumb">
+    <img src="images/21.jpg" alt="Finished color example: PC Room &amp; Billiard Hall (PC방 · 당구장)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 21</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-hangout">Hangout Spots</p>
+    <h2 class="title">PC Room &amp; Billiard Hall</h2>
+    <p class="ko" lang="ko">PC방 · 당구장</p>
+    <p class="story">Blue stripes lead to glowing screens on the ground floor, while above, billiard balls click softly beneath a warm lamp.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#6E9EC4"></span><span class="sw"><b>Screen Blue</b><i>#6E9EC4</i></span></li>
+          <li><span class="dot" style="background:#B9C3CC"></span><span class="sw"><b>PC Grey</b><i>#B9C3CC</i></span></li>
+          <li><span class="dot" style="background:#4E6A8A"></span><span class="sw"><b>Counter Navy</b><i>#4E6A8A</i></span></li>
+          <li><span class="dot" style="background:#E88FA3"></span><span class="sw"><b>Neon Pink</b><i>#E88FA3</i></span></li>
+          <li><span class="dot" style="background:#5E9E7A"></span><span class="sw"><b>Billiard Green</b><i>#5E9E7A</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="22" data-part="hangout" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 22 — Vinyl Record Shop &amp; Stationery · 레코드샵 · 문방구. Open color reference.">
+  <div class="thumb">
+    <img src="images/22.jpg" alt="Finished color example: Vinyl Record Shop &amp; Stationery (레코드샵 · 문방구)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 22</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-hangout">Hangout Spots</p>
+    <h2 class="title">Vinyl Record Shop &amp; Stationery</h2>
+    <p class="ko" lang="ko">레코드샵 · 문방구</p>
+    <p class="story">A cat in headphones spins vinyl beside a tiny stationery shop full of pencils, tape, and pocket-money treats.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#3A3735"></span><span class="sw"><b>Vinyl Black</b><i>#3A3735</i></span></li>
+          <li><span class="dot" style="background:#D9763F"></span><span class="sw"><b>Record Orange</b><i>#D9763F</i></span></li>
+          <li><span class="dot" style="background:#E9B44C"></span><span class="sw"><b>Sleeve Yellow</b><i>#E9B44C</i></span></li>
+          <li><span class="dot" style="background:#9FD0BE"></span><span class="sw"><b>Stationery Mint</b><i>#9FD0BE</i></span></li>
+          <li><span class="dot" style="background:#B98A5E"></span><span class="sw"><b>Wood Brown</b><i>#B98A5E</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="23" data-part="hangout" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 23 — Goods Shop &amp; Cat Cafe · 소품샵 · 고양이카페. Open color reference.">
+  <div class="thumb">
+    <img src="images/23.jpg" alt="Finished color example: Goods Shop &amp; Cat Cafe (소품샵 · 고양이카페)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 23</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-hangout">Hangout Spots</p>
+    <h2 class="title">Goods Shop &amp; Cat Cafe</h2>
+    <p class="ko" lang="ko">소품샵 · 고양이카페</p>
+    <p class="story">Pastel stripes frame a treasure trove of stickers and trinkets, with three cats watching from the sunny window seat above.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F4B2BC"></span><span class="sw"><b>Candy Pink</b><i>#F4B2BC</i></span></li>
+          <li><span class="dot" style="background:#A8D8C9"></span><span class="sw"><b>Mint Stripe</b><i>#A8D8C9</i></span></li>
+          <li><span class="dot" style="background:#F2C14E"></span><span class="sw"><b>Star Yellow</b><i>#F2C14E</i></span></li>
+          <li><span class="dot" style="background:#E07856"></span><span class="sw"><b>Ribbon Coral</b><i>#E07856</i></span></li>
+          <li><span class="dot" style="background:#F7EBD6"></span><span class="sw"><b>Cat Cream</b><i>#F7EBD6</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="24" data-part="hangout" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 24 — Bingsu Cafe &amp; Rooftop · 빙수카페 · 사진관 · 옥탑방. Open color reference.">
+  <div class="thumb">
+    <img src="images/24.jpg" alt="Finished color example: Bingsu Cafe &amp; Rooftop (빙수카페 · 사진관 · 옥탑방)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 24</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-hangout">Hangout Spots</p>
+    <h2 class="title">Bingsu Cafe &amp; Rooftop</h2>
+    <p class="ko" lang="ko">빙수카페 · 사진관 · 옥탑방</p>
+    <p class="story">Strawberry bingsu glows at street level, a photo studio keeps the second floor, and laundry flutters on the rooftop home above.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#E87F92"></span><span class="sw"><b>Berry Pink</b><i>#E87F92</i></span></li>
+          <li><span class="dot" style="background:#BFE0E8"></span><span class="sw"><b>Shaved Ice Blue</b><i>#BFE0E8</i></span></li>
+          <li><span class="dot" style="background:#9FD0BE"></span><span class="sw"><b>Awning Mint</b><i>#9FD0BE</i></span></li>
+          <li><span class="dot" style="background:#F2D2B6"></span><span class="sw"><b>Building Peach</b><i>#F2D2B6</i></span></li>
+          <li><span class="dot" style="background:#7FB5B0"></span><span class="sw"><b>Rooftop Teal</b><i>#7FB5B0</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="25" data-part="evening" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 25 — Crispy Chicken Joint &amp; Coin Karaoke · 치킨집 · 코인노래방. Open color reference.">
+  <div class="thumb">
+    <img src="images/25.jpg" alt="Finished color example: Crispy Chicken Joint &amp; Coin Karaoke (치킨집 · 코인노래방)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 25</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-evening">Evening Alleys</p>
+    <h2 class="title">Crispy Chicken Joint &amp; Coin Karaoke</h2>
+    <p class="ko" lang="ko">치킨집 · 코인노래방</p>
+    <p class="story">Red stripes and a scooter parked outside promise crispy chicken, with a happy little song waiting on the floor above.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#E3A24A"></span><span class="sw"><b>Fried Gold</b><i>#E3A24A</i></span></li>
+          <li><span class="dot" style="background:#D0483A"></span><span class="sw"><b>Scooter Red</b><i>#D0483A</i></span></li>
+          <li><span class="dot" style="background:#C8B4D9"></span><span class="sw"><b>Lavender Wall</b><i>#C8B4D9</i></span></li>
+          <li><span class="dot" style="background:#C9A66B"></span><span class="sw"><b>Beer Crate Tan</b><i>#C9A66B</i></span></li>
+          <li><span class="dot" style="background:#B5703C"></span><span class="sw"><b>Chicken Brown</b><i>#B5703C</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="26" data-part="evening" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 26 — Pocha Tent &amp; Udon Shop · 포장마차 · 우동집. Open color reference.">
+  <div class="thumb">
+    <img src="images/26.jpg" alt="Finished color example: Pocha Tent &amp; Udon Shop (포장마차 · 우동집)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 26</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-evening">Evening Alleys</p>
+    <h2 class="title">Pocha Tent &amp; Udon Shop</h2>
+    <p class="ko" lang="ko">포장마차 · 우동집</p>
+    <p class="story">String bulbs glow over a striped pocha tent, where a bear lifts a skewer and the udon shop next door keeps a warm bowl ready.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D0483A"></span><span class="sw"><b>Tarp Red</b><i>#D0483A</i></span></li>
+          <li><span class="dot" style="background:#F2C14E"></span><span class="sw"><b>Bulb Yellow</b><i>#F2C14E</i></span></li>
+          <li><span class="dot" style="background:#8CA8C4"></span><span class="sw"><b>Dusk Blue</b><i>#8CA8C4</i></span></li>
+          <li><span class="dot" style="background:#F8E8C8"></span><span class="sw"><b>Broth Cream</b><i>#F8E8C8</i></span></li>
+          <li><span class="dot" style="background:#7FA05B"></span><span class="sw"><b>Soju Green</b><i>#7FA05B</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="27" data-part="evening" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 27 — Hanok Tea House &amp; Cake Shop · 찻집 · 케이크샵. Open color reference.">
+  <div class="thumb">
+    <img src="images/27.jpg" alt="Finished color example: Hanok Tea House &amp; Cake Shop (찻집 · 케이크샵)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 27</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-evening">Evening Alleys</p>
+    <h2 class="title">Hanok Tea House &amp; Cake Shop</h2>
+    <p class="ko" lang="ko">찻집 · 케이크샵</p>
+    <p class="story">Old wooden eaves and a red lantern shelter a quiet tea room, while the pink cake shop next door sweetens the evening.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#A9784E"></span><span class="sw"><b>Hanok Wood</b><i>#A9784E</i></span></li>
+          <li><span class="dot" style="background:#7C8A96"></span><span class="sw"><b>Roof Slate</b><i>#7C8A96</i></span></li>
+          <li><span class="dot" style="background:#9BBE9A"></span><span class="sw"><b>Tea Green</b><i>#9BBE9A</i></span></li>
+          <li><span class="dot" style="background:#F2AFA6"></span><span class="sw"><b>Cake Pink</b><i>#F2AFA6</i></span></li>
+          <li><span class="dot" style="background:#C8432C"></span><span class="sw"><b>Lantern Red</b><i>#C8432C</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="28" data-part="evening" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 28 — Cake Studio &amp; Flower Shop · 케이크샵 · 꽃집. Open color reference.">
+  <div class="thumb">
+    <img src="images/28.jpg" alt="Finished color example: Cake Studio &amp; Flower Shop (케이크샵 · 꽃집)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 28</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-evening">Evening Alleys</p>
+    <h2 class="title">Cake Studio &amp; Flower Shop</h2>
+    <p class="ko" lang="ko">케이크샵 · 꽃집</p>
+    <p class="story">Downstairs, ribboned cake boxes gleam behind the glass, while upstairs, cut flowers and hanging plants lean out to say hello.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F4A7B5"></span><span class="sw"><b>Ribbon Pink</b><i>#F4A7B5</i></span></li>
+          <li><span class="dot" style="background:#F8EBD6"></span><span class="sw"><b>Cake Cream</b><i>#F8EBD6</i></span></li>
+          <li><span class="dot" style="background:#E87F92"></span><span class="sw"><b>Strawberry</b><i>#E87F92</i></span></li>
+          <li><span class="dot" style="background:#9FD0BE"></span><span class="sw"><b>Mint Door</b><i>#9FD0BE</i></span></li>
+          <li><span class="dot" style="background:#7FA05B"></span><span class="sw"><b>Flower Green</b><i>#7FA05B</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="29" data-part="evening" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 29 — Cat Cafe &amp; Pharmacy · 고양이카페 · 약국. Open color reference.">
+  <div class="thumb">
+    <img src="images/29.jpg" alt="Finished color example: Cat Cafe &amp; Pharmacy (고양이카페 · 약국)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 29</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-evening">Evening Alleys</p>
+    <h2 class="title">Cat Cafe &amp; Pharmacy</h2>
+    <p class="ko" lang="ko">고양이카페 · 약국</p>
+    <p class="story">Paw prints lead to the cat cafe on the corner, with a mint-green pharmacy and its shelves of bottles keeping watch above.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F2AFA6"></span><span class="sw"><b>Cat Cafe Pink</b><i>#F2AFA6</i></span></li>
+          <li><span class="dot" style="background:#D98A8A"></span><span class="sw"><b>Paw Print Rose</b><i>#D98A8A</i></span></li>
+          <li><span class="dot" style="background:#A8D8C9"></span><span class="sw"><b>Pharmacy Mint</b><i>#A8D8C9</i></span></li>
+          <li><span class="dot" style="background:#E39A4E"></span><span class="sw"><b>Cat Orange</b><i>#E39A4E</i></span></li>
+          <li><span class="dot" style="background:#C77B52"></span><span class="sw"><b>Terracotta Roof</b><i>#C77B52</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="30" data-part="evening" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 30 — Udon Corner &amp; Study Room · 우동집 · 독서실. Open color reference.">
+  <div class="thumb">
+    <img src="images/30.jpg" alt="Finished color example: Udon Corner &amp; Study Room (우동집 · 독서실)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 30</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-evening">Evening Alleys</p>
+    <h2 class="title">Udon Corner &amp; Study Room</h2>
+    <p class="ko" lang="ko">우동집 · 독서실</p>
+    <p class="story">A red lantern glows beside curtains of udon bowls, while students read quietly in the lamplit study room upstairs.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#E9B44C"></span><span class="sw"><b>Udon Broth</b><i>#E9B44C</i></span></li>
+          <li><span class="dot" style="background:#7FA3C4"></span><span class="sw"><b>Awning Blue</b><i>#7FA3C4</i></span></li>
+          <li><span class="dot" style="background:#B9C3CC"></span><span class="sw"><b>Desk Grey</b><i>#B9C3CC</i></span></li>
+          <li><span class="dot" style="background:#E39A4E"></span><span class="sw"><b>Fox Orange</b><i>#E39A4E</i></span></li>
+          <li><span class="dot" style="background:#D0483A"></span><span class="sw"><b>Lantern Red</b><i>#D0483A</i></span></li>
+    </ul>
+  </div>
+</article>
+  </section>
+  <p class="empty" id="empty" hidden>No pages in this chapter yet.</p>
+</main>
+
+<footer>
+  <p class="f-title">Studio Hanok · Cozy Korean Shops Coloring Book</p>
+  <p>Page numbers match your book (pages 01–30). Tap any card to zoom in while you color.</p>
+  <p class="small">Alcohol markers, colored pencils, and gel pens all work well — try your palette on the swatch test page first.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+  <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+  <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Previous page"><span aria-hidden="true">&#8249;</span></button>
+  <button class="lb-btn lb-next" id="lb-next" type="button" aria-label="Next page"><span aria-hidden="true">&#8250;</span></button>
+  <figure class="lb-figure" id="lb-figure">
+    <img id="lb-img" src="" alt="">
+  </figure>
+  <div class="lb-info">
+    <p class="lb-count" id="lb-count"></p>
+    <h2 id="lb-title"></h2>
+    <p class="lb-ko" id="lb-ko" lang="ko"></p>
+    <p class="lb-part" id="lb-part"></p>
+    <p class="lb-desc" id="lb-desc"></p>
+    <ul class="lb-palette" id="lb-palette" aria-label="Suggested marker colors"></ul>
+    <p class="lb-tip">Tap the arrows or swipe to browse · Esc to close</p>
+  </div>
+</div>
+
+<script>
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.pill'));
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  var lbCount = document.getElementById('lb-count');
+  var lbTitle = document.getElementById('lb-title');
+  var lbKo = document.getElementById('lb-ko');
+  var lbPart = document.getElementById('lb-part');
+  var lbDesc = document.getElementById('lb-desc');
+  var lbPal = document.getElementById('lb-palette');
+  var lbFigure = document.getElementById('lb-figure');
+  var btnClose = document.getElementById('lb-close');
+  var btnPrev = document.getElementById('lb-prev');
+  var btnNext = document.getElementById('lb-next');
+  var emptyMsg = document.getElementById('empty');
+  var visible = cards.slice();
+  var current = 0;
+  var lastFocus = null;
+
+  function applyFilter(part) {
+    visible = part === 'all' ? cards.slice() : cards.filter(function (c) { return c.dataset.part === part; });
+    cards.forEach(function (c) {
+      var show = visible.indexOf(c) !== -1;
+      if (show) { c.removeAttribute('hidden'); } else { c.setAttribute('hidden', ''); }
+    });
+    pills.forEach(function (p) {
+      var on = p.dataset.part === part;
+      p.classList.toggle('active', on);
+      p.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    emptyMsg.hidden = visible.length !== 0;
+  }
+
+  function fill(card) {
+    var img = card.querySelector('.thumb img');
+    var no = card.dataset.no;
+    lbImg.src = img.getAttribute('src');
+    lbImg.alt = img.getAttribute('alt');
+    lbCount.textContent = 'Page ' + no + ' of 30 · ' + (visible.indexOf(card) + 1) + ' of ' + visible.length + ' shown';
+    lbTitle.textContent = card.querySelector('.title').textContent;
+    lbKo.textContent = card.querySelector('.ko').textContent;
+    lbPart.textContent = card.querySelector('.part').textContent;
+    lbDesc.textContent = card.querySelector('.story').textContent;
+    lbPal.innerHTML = '';
+    card.querySelectorAll('.palette li').forEach(function (li) {
+      var dot = li.querySelector('.dot');
+      var b = li.querySelector('b');
+      var i = li.querySelector('i');
+      var item = document.createElement('li');
+      var d = document.createElement('span');
+      d.className = 'dot';
+      d.style.background = dot.style.background;
+      var sw = document.createElement('span');
+      sw.className = 'sw';
+      var nb = document.createElement('b');
+      nb.textContent = b.textContent;
+      var nh = document.createElement('i');
+      nh.textContent = i.textContent;
+      sw.appendChild(nb); sw.appendChild(nh);
+      item.appendChild(d); item.appendChild(sw);
+      lbPal.appendChild(item);
+    });
+    lb.scrollTop = 0;
+  }
+
+  function openLightbox(card) {
+    lastFocus = card;
+    current = Math.max(0, visible.indexOf(card));
+    fill(card);
+    lb.hidden = false;
+    document.documentElement.classList.add('no-scroll');
+    window.requestAnimationFrame(function () { lb.classList.add('open'); });
+    btnClose.focus({ preventScroll: true });
+  }
+
+  function closeLightbox() {
+    lb.classList.remove('open');
+    lb.hidden = true;
+    document.documentElement.classList.remove('no-scroll');
+    if (lastFocus) { lastFocus.focus({ preventScroll: true }); }
+  }
+
+  function step(dir) {
+    if (!visible.length) return;
+    current = (current + dir + visible.length) % visible.length;
+    fill(visible[current]);
+  }
+
+  cards.forEach(function (card) {
+    card.addEventListener('click', function () { openLightbox(card); });
+    card.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(card); }
+    });
+  });
+
+  pills.forEach(function (p) {
+    p.addEventListener('click', function () {
+      applyFilter(p.dataset.part);
+      try { window.scrollTo({ top: document.querySelector('.filters').offsetTop, behavior: 'smooth' }); } catch (e) {}
+    });
+  });
+
+  btnClose.addEventListener('click', closeLightbox);
+  btnPrev.addEventListener('click', function () { step(-1); });
+  btnNext.addEventListener('click', function () { step(1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLightbox(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') { closeLightbox(); }
+    else if (e.key === 'ArrowRight') { step(1); }
+    else if (e.key === 'ArrowLeft') { step(-1); }
+    else if (e.key === 'Tab') {
+      var f = [btnClose, btnPrev, btnNext];
+      var idx = f.indexOf(document.activeElement);
+      if (!e.shiftKey && idx === f.length - 1) { e.preventDefault(); f[0].focus(); }
+      else if (e.shiftKey && idx === 0) { e.preventDefault(); f[f.length - 1].focus(); }
+    }
+  });
+
+  var touchX = null, touchY = null;
+  lbFigure.addEventListener('touchstart', function (e) {
+    if (e.touches.length === 1) { touchX = e.touches[0].clientX; touchY = e.touches[0].clientY; }
+  }, { passive: true });
+  lbFigure.addEventListener('touchend', function (e) {
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    var dy = e.changedTouches[0].clientY - touchY;
+    if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy)) { step(dx < 0 ? 1 : -1); }
+    touchX = null; touchY = null;
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
